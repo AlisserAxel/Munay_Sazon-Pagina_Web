@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terracota: #8C3A2B;
+  --color-terracota-dark: #6F2D21;
+  --color-ocre: #C8952B;
+  --color-ocre-light: #E3B85A;
+  --color-andino: #3F5D45;
+  --color-andino-dark: #2F4635;
+  --color-crema: #F6EFE4;
+  --color-crema-dark: #EDE1CE;
+  --color-carbon: #241C18;
+  --color-carbon-soft: #4A3F38;
+  --color-hueso: #FBF8F3;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-carbon);
+    background-color: var(--color-hueso);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  ::selection {
+    background: #E3B85A;
+    color: #241C18;
+  }
+}
+
+/* Utility: subtle andean pattern overlay */
+.pattern-chakana {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%238C3A2B' fill-opacity='0.06'%3E%3Cpath d='M24 24h12v12H24zM24 12h12v12H24zM24 36h12v12H24zM12 24h12v12H12zM36 24h12v12H36zM0 24h12v12H0zM48 24h12v12H48zM24 0h12v12H24zM24 48h12v12H24z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.pattern-dark {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23F6EFE4' fill-opacity='0.05'%3E%3Cpath d='M24 24h12v12H24zM24 12h12v12H24zM24 36h12v12H24zM12 24h12v12H12zM36 24h12v12H36zM0 24h12v12H0zM48 24h12v12H48zM24 0h12v12H24zM24 48h12v12H24z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
